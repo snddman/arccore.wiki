@@ -1,1 +1,1 @@
-This is a footer
+[Begin Here](https://github.com/snddman/arccore/wiki/Begin-Here)
